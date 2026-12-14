@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Employee {
+public class Employees {
     int EID;
     int Salary;
     String Name;
@@ -28,8 +28,8 @@ public class Employee {
     }
 
     public static void main(String[] args) {
-        Employee emp = new Employee();
+        Employees emp = new Employees();
         emp.getDetails();
-        emp.displayDetails();
+        System.out.print("The output ", emp.displayDetails());
     }
 }
