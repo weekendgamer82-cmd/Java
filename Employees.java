@@ -30,6 +30,6 @@ public class Employees {
     public static void main(String[] args) {
         Employees emp = new Employees();
         emp.getDetails();
-        System.out.print("The output ", emp.displayDetails());
+        System.out.printf("The output ", emp.displayDetails());
     }
 }
